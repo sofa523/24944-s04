@@ -1,4 +1,5 @@
 m01 first line
-m02 fixbag
+m02 new line not ready
 m01 second line
 m01 last line
+m02 new line not ready from
